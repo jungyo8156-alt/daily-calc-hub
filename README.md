@@ -1,0 +1,75 @@
+# Daily Calc Hub — 30 free browser calculators
+
+Thirty small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Every page runs client-side: no account, no install, no backend for the numbers.
+
+**Live:** https://daily-calc-hub.pages.dev/
+
+## What's inside
+
+| # | Calculator | Live |
+|---|---|---|
+| 01 | Year-end tax card ratio (Korea, 25% threshold) | [/tax-simulator/](https://daily-calc-hub.pages.dev/tax-simulator/) |
+| 02 | AI prompt builder | [/prompt-builder/](https://daily-calc-hub.pages.dev/prompt-builder/) |
+| 03 | Side-job take-home after 3.3% withholding | [/sidejob-calc/](https://daily-calc-hub.pages.dev/sidejob-calc/) |
+| 04 | Salary, 4 major insurances, severance (2026 rates) | [/salary-calc/](https://daily-calc-hub.pages.dev/salary-calc/) |
+| 05 | Stock averaging-down and dividend yield | [/stock-calc/](https://daily-calc-hub.pages.dev/stock-calc/) |
+| 06 | Freelance hourly rate and project margin (EN) | [/global-rate-calc/](https://daily-calc-hub.pages.dev/global-rate-calc/) |
+| 07 | Car running cost and installment | [/car-cost-calc/](https://daily-calc-hub.pages.dev/car-cost-calc/) |
+| 08 | Electricity and gas progressive rates | [/utility-bill-calc/](https://daily-calc-hub.pages.dev/utility-bill-calc/) |
+| 09 | Parental leave pay, 6+6 (2026) | [/parental-leave-calc/](https://daily-calc-hub.pages.dev/parental-leave-calc/) |
+| 10 | Creator revenue (Shorts, TikTok, blog) | [/creator-revenue-calc/](https://daily-calc-hub.pages.dev/creator-revenue-calc/) |
+| 11 | Loan repayment comparison | [/loan-calc/](https://daily-calc-hub.pages.dev/loan-calc/) |
+| 12 | Rent vs. jeonse break-even | [/rent-vs-jeonse/](https://daily-calc-hub.pages.dev/rent-vs-jeonse/) |
+| 13 | Store margin, VAT, break-even ad spend | [/vat-margin-calc/](https://daily-calc-hub.pages.dev/vat-margin-calc/) |
+| 14 | Compound interest and FIRE (EN) | [/global-compound-calc/](https://daily-calc-hub.pages.dev/global-compound-calc/) |
+| 15 | Zakat and Hijri date (EN) | [/zakat-hijri-calc/](https://daily-calc-hub.pages.dev/zakat-hijri-calc/) |
+| 16 | Korea trip budget planner (EN) | [/k-travel-budget-calc/](https://daily-calc-hub.pages.dev/k-travel-budget-calc/) |
+| 17 | Korean name generator (EN) | [/korean-name-generator/](https://daily-calc-hub.pages.dev/korean-name-generator/) |
+| 18 | Severance pay after tax (2026) | [/severance-calc/](https://daily-calc-hub.pages.dev/severance-calc/) |
+| 19 | Unemployment benefit (2026) | [/unemployment-calc/](https://daily-calc-hub.pages.dev/unemployment-calc/) |
+| 20 | Hourly / annual salary converter (EN) | [/hourly-salary-converter/](https://daily-calc-hub.pages.dev/hourly-salary-converter/) |
+| 21 | Shared expense splitter | [/split-pay/](https://daily-calc-hub.pages.dev/split-pay/) |
+| 22 | Family handover message builder | [/family-shift/](https://daily-calc-hub.pages.dev/family-shift/) |
+| 23 | Earned income / child tax credit (2026) | [/eitc-calc/](https://daily-calc-hub.pages.dev/eitc-calc/) |
+| 24 | Parental benefit, leave, reduced hours (2026) | [/parental-benefit-calc/](https://daily-calc-hub.pages.dev/parental-benefit-calc/) |
+| 25 | Starter home appliance budget | [/starter-budget-calc/](https://daily-calc-hub.pages.dev/starter-budget-calc/) |
+| 26 | AI search readiness (GEO/AIO) checker | [/geo-audit/](https://daily-calc-hub.pages.dev/geo-audit/) |
+| 27 | AI tool and automation ROI (EN) | [/ai-roi-calc/](https://daily-calc-hub.pages.dev/ai-roi-calc/) |
+| 28 | Freelance minimum rate (from target net income) | [/freelance-rate-calc/](https://daily-calc-hub.pages.dev/freelance-rate-calc/) |
+| 29 | Year-end tax refund (Korea, 2026) | [/yearend-tax-calc/](https://daily-calc-hub.pages.dev/yearend-tax-calc/) |
+| 30 | SaaS LTV and CAC payback (EN) | [/saas-ltv-calc/](https://daily-calc-hub.pages.dev/saas-ltv-calc/) |
+
+## How it works
+
+- Static HTML/CSS/JS, one directory per calculator, deployed on Cloudflare Pages.
+- All math runs in the browser. Inputs are kept in `localStorage` only so a reload doesn't lose your numbers; nothing is sent to a server.
+- No accounts, no cookies for tracking logic. Ads may be served on the pages (Google AdSense); they don't affect the calculations.
+- Each page has its own `privacy.html` that states the same thing in more detail.
+
+## Accuracy and scope
+
+- The Korean tax and benefit calculators encode 2026 rules (rates, caps, thresholds) and are labeled with their basis date on the page. Rules change annually — check the page's date before relying on a number.
+- Results are estimates for planning, not tax advice. Filing decisions should follow the official guidance from the relevant authority.
+- Several formulas are deliberately simplified (e.g. simplified withholding table for salary). The calculation method is documented on each page.
+
+## Running locally
+
+```bash
+# any static server works
+python3 -m http.server 8000
+# then open http://localhost:8000/
+```
+
+## Contributing
+
+If a formula is wrong for your jurisdiction, or a case is missing, open an issue with the inputs, the expected result and the source for the rule. Calculation fixes are the most valuable contribution right now.
+
+## Related
+
+- Newsletter (Korean) with the full tour: https://maily.so/eaglefivelab/posts/knrjk334zld
+- Optional paid workbooks (Korean PDF + Excel): https://daily-calc-hub.pages.dev/kits/
+
+## License
+
+Code is provided as-is for reference. Branding, copy and the paid workbooks are not licensed for redistribution.
