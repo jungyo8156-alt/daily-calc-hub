@@ -72,4 +72,4 @@ If a formula is wrong for your jurisdiction, or a case is missing, open an issue
 
 ## License
 
-Code is provided as-is for reference. Branding, copy and the paid workbooks are not licensed for redistribution.
+MIT — see [LICENSE](LICENSE). Branding, copy and the paid workbooks are not licensed for redistribution.
