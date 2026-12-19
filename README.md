@@ -1,6 +1,6 @@
-# Daily Calc Hub — 30 free browser calculators
+# Daily Calc Hub — 32 free browser calculators
 
-Thirty small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-two small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -39,6 +39,8 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 28 | Freelance minimum rate (from target net income) | [/freelance-rate-calc/](https://daily-calc-hub.pages.dev/freelance-rate-calc/) |
 | 29 | Year-end tax refund (Korea, 2026) | [/yearend-tax-calc/](https://daily-calc-hub.pages.dev/yearend-tax-calc/) |
 | 30 | SaaS LTV and CAC payback (EN) | [/saas-ltv-calc/](https://daily-calc-hub.pages.dev/saas-ltv-calc/) |
+| 31 | AI API token cost and margin (EN) | [/ai-api-cost-calc/](https://daily-calc-hub.pages.dev/ai-api-cost-calc/) |
+| 32 | Agency retainer and client profit (EN) | [/agency-retainer-calc/](https://daily-calc-hub.pages.dev/agency-retainer-calc/) |
 
 ## How it works
 
