@@ -1,6 +1,6 @@
-# Daily Calc Hub — 32 free browser calculators
+# Daily Calc Hub — 34 free browser calculators
 
-Thirty-two small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-four small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -41,6 +41,8 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 30 | SaaS LTV and CAC payback (EN) | [/saas-ltv-calc/](https://daily-calc-hub.pages.dev/saas-ltv-calc/) |
 | 31 | AI API token cost and margin (EN) | [/ai-api-cost-calc/](https://daily-calc-hub.pages.dev/ai-api-cost-calc/) |
 | 32 | Agency retainer and client profit (EN) | [/agency-retainer-calc/](https://daily-calc-hub.pages.dev/agency-retainer-calc/) |
+| 33 | Korea weekly holiday pay and part-time wage (KO, 2026 minimum wage) | [/weekly-holiday-pay-calc/](https://daily-calc-hub.pages.dev/weekly-holiday-pay-calc/) |
+| 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
 
 ## How it works
 
