@@ -1,6 +1,6 @@
-# Daily Calc Hub — 34 free browser calculators
+# Daily Calc Hub — 35 free browser calculators
 
-Thirty-four small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-five small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -43,6 +43,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 32 | Agency retainer and client profit (EN) | [/agency-retainer-calc/](https://daily-calc-hub.pages.dev/agency-retainer-calc/) |
 | 33 | Korea weekly holiday pay and part-time wage (KO, 2026 minimum wage) | [/weekly-holiday-pay-calc/](https://daily-calc-hub.pages.dev/weekly-holiday-pay-calc/) |
 | 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
+| 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
 
 ## How it works
 
