@@ -45,6 +45,13 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
 | 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
 
+## What changed in v1.0.0 (21 Dec 2026)
+
+- All 35 calculators are live; the hub and every calculator page carry JSON-LD, `llms.txt` and `llms-full.txt` descriptions.
+- Each calculator has a copy-ready AI prompt filled from your own inputs, plus a link to the most relevant free companion or paid workbook (optional — every calculator stays free).
+- The freelance rate page now labels its reserve basis clearly: this calculator reserves on the payout after platform fees, while the $12 Freelance Profit Tracker workbook reserves on net profit after expenses. On a $500 job with a 10% fee, $60 costs and a 25% reserve that is $277.50 kept here vs $292.50 in the workbook.
+- The agency retainer page explains which of its two $19 workbooks to pick (Client Retainer vs Agency Capacity), and the Etsy fee page adds a break-even ROAS prompt before running ads.
+
 ## Popular calculators
 
 - Freelance hourly rate & project margin (EN): https://daily-calc-hub.pages.dev/global-rate-calc/
@@ -84,6 +91,7 @@ If a formula is wrong for your jurisdiction, or a case is missing, open an issue
 - Newsletter (Korean) with the full tour: https://maily.so/eaglefivelab/posts/knrjk334zld
 - Worked example post on DEV: https://dev.to/eaglefivelab/the-fees-and-taxes-inside-a-freelance-rate-a-500-project-pays-27750-399i
 - Optional paid workbooks (Korean and English PDF + Excel): https://daily-calc-hub.pages.dev/kits/
+- Release notes: https://github.com/jungyo8156-alt/daily-calc-hub/releases
 
 ## License
 
