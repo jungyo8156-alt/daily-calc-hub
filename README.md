@@ -45,6 +45,15 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
 | 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
 
+## Popular calculators
+
+- Freelance hourly rate & project margin (EN): https://daily-calc-hub.pages.dev/global-rate-calc/
+- Etsy fees, profit & price floor (EN): https://daily-calc-hub.pages.dev/etsy-fee-calc/
+- AI tool & automation ROI (EN): https://daily-calc-hub.pages.dev/ai-roi-calc/
+- Seoul & Korea trip budget planner (EN): https://daily-calc-hub.pages.dev/k-travel-budget-calc/
+- 2026 year-end tax refund (KO): https://daily-calc-hub.pages.dev/yearend-tax-calc/
+- Korea housing subscription score, 84 points (KO): https://daily-calc-hub.pages.dev/housing-score-calc/
+
 ## How it works
 
 - Static HTML/CSS/JS, one directory per calculator, deployed on Cloudflare Pages.
@@ -73,7 +82,8 @@ If a formula is wrong for your jurisdiction, or a case is missing, open an issue
 ## Related
 
 - Newsletter (Korean) with the full tour: https://maily.so/eaglefivelab/posts/knrjk334zld
-- Optional paid workbooks (Korean PDF + Excel): https://daily-calc-hub.pages.dev/kits/
+- Worked example post on DEV: https://dev.to/eaglefivelab/the-fees-and-taxes-inside-a-freelance-rate-a-500-project-pays-27750-399i
+- Optional paid workbooks (Korean and English PDF + Excel): https://daily-calc-hub.pages.dev/kits/
 
 ## License
 
