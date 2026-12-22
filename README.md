@@ -1,6 +1,6 @@
-# Daily Calc Hub — 35 free browser calculators
+# Daily Calc Hub — 36 free browser calculators
 
-Thirty-five small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-six small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -44,6 +44,13 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 33 | Korea weekly holiday pay and part-time wage (KO, 2026 minimum wage) | [/weekly-holiday-pay-calc/](https://daily-calc-hub.pages.dev/weekly-holiday-pay-calc/) |
 | 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
 | 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
+| 36 | US 1099 self-employment tax, Schedule SE and quarterly set-aside (EN, 2026) | [/self-employment-tax-calc/](https://daily-calc-hub.pages.dev/self-employment-tax-calc/) |
+
+## What changed in v1.0.1 (22 Dec 2026)
+
+- Added calculator #36, the **1099 Self-Employment Tax Calculator 2026**: net earnings at 92.35% of Schedule C profit, 12.4% Social Security up to $184,500 (less W-2 wages), 2.9% Medicare, 0.9% Additional Medicare over the filing threshold, the half-SE-tax deduction, a federal/state planning set-aside, the quarterly schedule and a profit-scenario table. Checked with 1,205 assertions against an independent Python model.
+- Added sample result blocks (real numbers from each workbook and its verification report) to the 13 Korean kit pages that had no preview, and pointed 8 more kits at their free companion calculator.
+- Technical write-up: https://dev.to/eaglefivelab/modeling-2026-us-self-employment-tax-twice-javascript-python-and-diffing-1205-results-5bfe
 
 ## What changed in v1.0.0 (21 Dec 2026)
 
@@ -60,6 +67,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 - Seoul & Korea trip budget planner (EN): https://daily-calc-hub.pages.dev/k-travel-budget-calc/
 - 2026 year-end tax refund (KO): https://daily-calc-hub.pages.dev/yearend-tax-calc/
 - Korea housing subscription score, 84 points (KO): https://daily-calc-hub.pages.dev/housing-score-calc/
+- US 1099 self-employment tax, Schedule SE & quarterly set-aside (EN): https://daily-calc-hub.pages.dev/self-employment-tax-calc/
 
 ## How it works
 
@@ -90,6 +98,7 @@ If a formula is wrong for your jurisdiction, or a case is missing, open an issue
 
 - Newsletter (Korean) with the full tour: https://maily.so/eaglefivelab/posts/knrjk334zld
 - Worked example post on DEV: https://dev.to/eaglefivelab/the-fees-and-taxes-inside-a-freelance-rate-a-500-project-pays-27750-399i
+- 2026 self-employment tax write-up on DEV: https://dev.to/eaglefivelab/modeling-2026-us-self-employment-tax-twice-javascript-python-and-diffing-1205-results-5bfe
 - Optional paid workbooks (Korean and English PDF + Excel): https://daily-calc-hub.pages.dev/kits/
 - Release notes: https://github.com/jungyo8156-alt/daily-calc-hub/releases
 
