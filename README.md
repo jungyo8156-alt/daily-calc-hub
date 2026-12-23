@@ -1,6 +1,6 @@
-# Daily Calc Hub — 36 free browser calculators
+# Daily Calc Hub — 37 free browser calculators
 
-Thirty-six small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-seven small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -45,6 +45,13 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 34 | Etsy fees, profit and price floor (EN) | [/etsy-fee-calc/](https://daily-calc-hub.pages.dev/etsy-fee-calc/) |
 | 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
 | 36 | US 1099 self-employment tax, Schedule SE and quarterly set-aside (EN, 2026) | [/self-employment-tax-calc/](https://daily-calc-hub.pages.dev/self-employment-tax-calc/) |
+| 37 | US quarterly estimated tax, Form 1040-ES safe harbor and due dates (EN, 2026) | [/estimated-tax-calc/](https://daily-calc-hub.pages.dev/estimated-tax-calc/) |
+
+## What changed in v1.0.2 (23 Dec 2026)
+
+- Added calculator #37, the **Quarterly Estimated Tax Calculator 2026 (Form 1040-ES)**: 2026 federal brackets and standard deduction (Rev. Proc. 2025-32) plus Schedule SE, the 90%-of-2026-tax vs 100%/110%-of-2025-tax safe harbor test, the required annual payment, withholding and payments already made, the $1,000 after-withholding rule and the four 2026 due dates (April 15, June 15, September 15, 2026; January 15, 2027). Checked with 2,995 assertions against an independent Python model.
+- Cross-links between calculators #36 and #37, with the $12 Freelance Profit Tracker linked directly from the result screen (Gumroad and Payhip).
+- `sitemap.xml` now lists 115 URLs (37 calculators + 40 kit pages + hub and catalog).
 
 ## What changed in v1.0.1 (22 Dec 2026)
 
@@ -68,6 +75,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 - 2026 year-end tax refund (KO): https://daily-calc-hub.pages.dev/yearend-tax-calc/
 - Korea housing subscription score, 84 points (KO): https://daily-calc-hub.pages.dev/housing-score-calc/
 - US 1099 self-employment tax, Schedule SE & quarterly set-aside (EN): https://daily-calc-hub.pages.dev/self-employment-tax-calc/
+- US quarterly estimated tax, Form 1040-ES safe harbor & due dates (EN): https://daily-calc-hub.pages.dev/estimated-tax-calc/
 
 ## How it works
 
