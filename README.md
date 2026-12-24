@@ -1,6 +1,6 @@
-# Daily Calc Hub — 37 free browser calculators
+# Daily Calc Hub — 38 free browser calculators
 
-Thirty-seven small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-eight small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -46,6 +46,13 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 35 | Korea housing subscription score, 84 points (청약 가점) | [/housing-score-calc/](https://daily-calc-hub.pages.dev/housing-score-calc/) |
 | 36 | US 1099 self-employment tax, Schedule SE and quarterly set-aside (EN, 2026) | [/self-employment-tax-calc/](https://daily-calc-hub.pages.dev/self-employment-tax-calc/) |
 | 37 | US quarterly estimated tax, Form 1040-ES safe harbor and due dates (EN, 2026) | [/estimated-tax-calc/](https://daily-calc-hub.pages.dev/estimated-tax-calc/) |
+| 38 | US W-4 withholding per paycheck, 2026 tax and refund estimate (EN, 2026) | [/w4-withholding-calc/](https://daily-calc-hub.pages.dev/w4-withholding-calc/) |
+
+## What changed in v1.0.3 (24 Dec 2026)
+
+- Added calculator #38, the **W-4 Withholding Calculator 2026**: taxable wages per paycheck × pay frequency (52 / 26 / 24 / 12), filing status, the Form W-4 Step 2 checkbox, Step 3 credits, Step 4(a)–(c) and an optional second job, run through IRS Publication 15-T (2026) Worksheet 1A and the 2026 percentage method tables (standard and Step 2 checkbox schedules). Shows the line 4b withholding per paycheck, the 2026 tax on those wages, a refund or balance-due estimate, a two-job check, FICA and take-home pay. Checked with 5,167 assertions against an independent Python model.
+- Cross-links from #37 (1040-ES) and #20 (hourly/annual take-home) to #38, with the $12 Freelance Profit Tracker linked from the result screen (Gumroad and Payhip).
+- `sitemap.xml` now lists 117 URLs (38 calculators + 40 kit pages + hub and catalog). IndexNow resubmitted 117 URLs (api.indexnow.org 200, bing 200).
 
 ## What changed in v1.0.2 (23 Dec 2026)
 
@@ -76,6 +83,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 - Korea housing subscription score, 84 points (KO): https://daily-calc-hub.pages.dev/housing-score-calc/
 - US 1099 self-employment tax, Schedule SE & quarterly set-aside (EN): https://daily-calc-hub.pages.dev/self-employment-tax-calc/
 - US quarterly estimated tax, Form 1040-ES safe harbor & due dates (EN): https://daily-calc-hub.pages.dev/estimated-tax-calc/
+- US W-4 withholding per paycheck & refund estimate (EN): https://daily-calc-hub.pages.dev/w4-withholding-calc/
 
 ## How it works
 
