@@ -1,6 +1,6 @@
-# Daily Calc Hub — 38 free browser calculators
+# Daily Calc Hub — 39 free browser calculators
 
-Thirty-eight small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Thirty-nine small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -47,6 +47,13 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 36 | US 1099 self-employment tax, Schedule SE and quarterly set-aside (EN, 2026) | [/self-employment-tax-calc/](https://daily-calc-hub.pages.dev/self-employment-tax-calc/) |
 | 37 | US quarterly estimated tax, Form 1040-ES safe harbor and due dates (EN, 2026) | [/estimated-tax-calc/](https://daily-calc-hub.pages.dev/estimated-tax-calc/) |
 | 38 | US W-4 withholding per paycheck, 2026 tax and refund estimate (EN, 2026) | [/w4-withholding-calc/](https://daily-calc-hub.pages.dev/w4-withholding-calc/) |
+| 39 | US capital gains tax, 0% / 15% / 20% long-term brackets, short-term and NIIT 3.8% (EN, 2026) | [/capital-gains-tax-calc/](https://daily-calc-hub.pages.dev/capital-gains-tax-calc/) |
+
+## What changed in v1.0.4 (25 Dec 2026)
+
+- Added calculator #39, the **Capital Gains Tax Calculator 2026**: enter other income, deductions, short-term and long-term gains or losses and filing status to stack the tax the way the IRS does — ordinary income (plus net short-term gain) fills the 2026 brackets (10%–37%), then the net long-term gain is taxed at 0% up to $49,450 of taxable income (single/MFS), $98,900 (married filing jointly) or $66,200 (head of household), 15% up to $545,500 / $613,700 / $579,600 (MFS $306,850), then 20%. Adds the 3.8% Net Investment Income Tax over $200,000 / $250,000 / $125,000, the $3,000 ($1,500 MFS) capital loss limit and carryforward, the after-tax gain, the next-$1,000 long-term rate and the 0% bracket room left. Checked with 4,741 assertions against an independent Python model.
+- Cross-links from #37 (1040-ES), #36 (1099 self-employment tax), #38 (W-4 withholding) and #14 (compound/FIRE) to #39, with the $12 Freelance Profit Tracker linked from the result screen (Gumroad and Payhip).
+- `sitemap.xml` now lists 119 URLs (39 calculators + 40 kit pages + hub and catalog). IndexNow resubmitted 119 URLs (api.indexnow.org 200, bing 200).
 
 ## What changed in v1.0.3 (24 Dec 2026)
 
@@ -84,6 +91,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 - US 1099 self-employment tax, Schedule SE & quarterly set-aside (EN): https://daily-calc-hub.pages.dev/self-employment-tax-calc/
 - US quarterly estimated tax, Form 1040-ES safe harbor & due dates (EN): https://daily-calc-hub.pages.dev/estimated-tax-calc/
 - US W-4 withholding per paycheck & refund estimate (EN): https://daily-calc-hub.pages.dev/w4-withholding-calc/
+- US capital gains tax 2026 — 0% / 15% / 20% + NIIT (EN): https://daily-calc-hub.pages.dev/capital-gains-tax-calc/
 
 ## How it works
 
