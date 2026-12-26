@@ -1,6 +1,6 @@
-# Daily Calc Hub — 39 free browser calculators
+# Daily Calc Hub — 40 free browser calculators
 
-Thirty-nine small, static calculators for money questions that usually get rebuilt in a spreadsheet.
+Forty small, static calculators for money questions that usually get rebuilt in a spreadsheet.
 Every page runs client-side: no account, no install, no backend for the numbers.
 
 **Live:** https://daily-calc-hub.pages.dev/
@@ -48,6 +48,14 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 | 37 | US quarterly estimated tax, Form 1040-ES safe harbor and due dates (EN, 2026) | [/estimated-tax-calc/](https://daily-calc-hub.pages.dev/estimated-tax-calc/) |
 | 38 | US W-4 withholding per paycheck, 2026 tax and refund estimate (EN, 2026) | [/w4-withholding-calc/](https://daily-calc-hub.pages.dev/w4-withholding-calc/) |
 | 39 | US capital gains tax, 0% / 15% / 20% long-term brackets, short-term and NIIT 3.8% (EN, 2026) | [/capital-gains-tax-calc/](https://daily-calc-hub.pages.dev/capital-gains-tax-calc/) |
+| 40 | US 401(k) contribution, employer match, catch-up and retirement projection (EN, 2026) | [/401k-contribution-calc/](https://daily-calc-hub.pages.dev/401k-contribution-calc/) |
+
+## What changed in v1.0.5 (26 Dec 2026)
+
+- Added calculator #40, the **401(k) Contribution & Employer Match Calculator 2026**: enter your 2026 salary, contribution rate, an employer match formula (100% up to 3%, 50% up to 6%, 100% up to 4%/6% or custom), age band and catch-up, expected return, current balance and years to retirement. It applies the 2026 IRS limits (Notice 2025-67 / IR-2025-111): the $24,500 elective deferral limit (IRC §402(g)), the $8,000 catch-up at age 50+ and the $11,250 super catch-up at ages 60–63 (§414(v)), the $72,000 §415(c) annual additions cap ($80,000 / $83,250 with catch-up) and the $360,000 compensation limit (§401(a)(17)), flags the $150,000 Roth catch-up threshold, shows the employer match you earn and the match you leave on the table, per-paycheck (monthly / biweekly) amounts, remaining room to each limit, and a monthly-compounded balance at retirement. Checked with 7,497 assertions against an independent Python model.
+- Cross-links between #40 and #38 (W-4 withholding), #39 (capital gains), #36 (1099 self-employment tax) and #14 (compound/FIRE).
+- #39 capital gains page: the Freelance Profit Tracker CTA now says who the workbook is for (freelance, side-hustle and self-employed net profit and tax reserve) and notes that it is not for capital gains.
+- `sitemap.xml` now lists 121 URLs (40 calculators + 40 kit pages + hub and catalog). IndexNow resubmitted 121 URLs (api.indexnow.org 200, bing 200).
 
 ## What changed in v1.0.4 (25 Dec 2026)
 
@@ -92,6 +100,7 @@ Every page runs client-side: no account, no install, no backend for the numbers.
 - US quarterly estimated tax, Form 1040-ES safe harbor & due dates (EN): https://daily-calc-hub.pages.dev/estimated-tax-calc/
 - US W-4 withholding per paycheck & refund estimate (EN): https://daily-calc-hub.pages.dev/w4-withholding-calc/
 - US capital gains tax 2026 — 0% / 15% / 20% + NIIT (EN): https://daily-calc-hub.pages.dev/capital-gains-tax-calc/
+- US 401(k) contribution, employer match & 2026 limits (EN): https://daily-calc-hub.pages.dev/401k-contribution-calc/
 
 ## How it works
 
